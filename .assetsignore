@@ -1,0 +1,8 @@
+.git/
+.git/**
+.github/
+.github/**
+.gitignore
+.assetsignore
+package.json
+wrangler.jsonc
